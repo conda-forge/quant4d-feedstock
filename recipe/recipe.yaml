@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "1.1.0"
 
 package:
   name: quant4d
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/q/quant4d/quant4d-${{ version }}.tar.gz
-  sha256: 806d54f2576f9eab400711232cb0fc013a458fd1ae81f646f4c2c6b921697158
+  sha256: b2364232cadd15be457c7d2bf0c769c35eb27cff2d2c8a7acdc9409c0134c07b
 
 build:
   noarch: python
